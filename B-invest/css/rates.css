@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0A0A0A;
+    color: #E0E0E0;
+}
+
+.gradient-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    background: radial-gradient(circle at 20% 50%, #0A0A0A 0%, #051005 100%);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header {
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(0, 255, 0, 0.2);
+    margin-bottom: 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+}
+
+.logo-icon img {
+    width: 100%;
+    height: 100%;
+}
+
+.logo-text h1 {
+    font-size: 24px;
+    background: linear-gradient(135deg, #FFF, #00FF00);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.logo-text p {
+    font-size: 12px;
+    color: #00FF00;
+}
+
+.nav {
+    display: flex;
+    gap: 30px;
+}
+
+.nav a {
+    color: #E0E0E0;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav a:hover {
+    color: #00FF00;
+}
+
+.rates-placeholder {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.rates-placeholder i {
+    font-size: 80px;
+    color: #00FF00;
+    margin-bottom: 30px;
+    opacity: 0.5;
+}
+
+.rates-placeholder h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.rates-placeholder p {
+    font-size: 18px;
+    color: #888;
+    margin-bottom: 30px;
+}
+
+.loader {
+    width: 48px;
+    height: 48px;
+    border: 3px solid rgba(0, 255, 0, 0.2);
+    border-top: 3px solid #00FF00;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.soon-badge {
+    display: inline-block;
+    padding: 8px 20px;
+    background: rgba(0, 255, 0, 0.1);
+    border: 1px solid rgba(0, 255, 0, 0.3);
+    border-radius: 40px;
+    font-size: 14px;
+    color: #00FF00;
+}
+
+.btn-back {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 28px;
+    background: transparent;
+    border: 1px solid #00FF00;
+    border-radius: 40px;
+    color: #00FF00;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.btn-back:hover {
+    background: rgba(0, 255, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.footer {
+    text-align: center;
+    padding: 30px 0;
+    color: #666;
+    border-top: 1px solid rgba(0, 255, 0, 0.1);
+    margin-top: 60px;
+}
+
+.logo-icon {
+    opacity: 0;
+    transform: scale(0.5) rotate(-180deg);
+    transition: all 0.5s ease;
+}
+
+.logo-icon.loaded {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+}
+
+@media (max-width: 768px) {
+    .rates-placeholder h1 {
+        font-size: 32px;
+    }
+    .nav {
+        gap: 15px;
+    }
+}

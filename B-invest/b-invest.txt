@@ -1,0 +1,34 @@
+b-invest/
+│
+├── index.html
+├── courses.html
+├── login.html
+├── dashboard.html
+├── admin.html
+├── request_file.html
+├── rates.html
+├── faq.html
+│
+├── assets/
+│   ├── logo-main.svg
+│   └── logo-courses.svg
+│
+├── css/
+│   ├── index.css
+│   ├── courses.css
+│   ├── login.css
+│   ├── dashboard.css
+│   ├── admin.css
+│   ├── request_file.css
+│   ├── rates.css
+│   └── faq.css
+│
+└── js/
+    ├── index.js
+    ├── courses.js
+    ├── login.js
+    ├── dashboard.js
+    ├── admin.js
+    ├── request_file.js
+    ├── rates.js
+    └── faq.js

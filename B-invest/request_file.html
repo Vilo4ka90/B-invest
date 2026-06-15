@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Запросить файл | B-invest</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/request_file.css">
+</head>
+<body>
+    <div class="gradient-bg"></div>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon" id="logoIcon"></div>
+                <div class="logo-text">
+                    <h1>B-invest</h1>
+                    <p>Бабай-Инвест</p>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="dashboard.html">← Назад в кабинет</a>
+            </nav>
+        </header>
+
+        <section class="request-form">
+            <h1>Подать заявку на файл</h1>
+            <form id="fileRequestForm">
+                <div class="input-group">
+                    <i class="fas fa-file-alt"></i>
+                    <select id="fileSelect" required>
+                        <option value="">Выбери курс</option>
+                        <option value="Введение в трейдинг.pdf">Введение в трейдинг</option>
+                        <option value="Свечной анализ.pdf">Свечной анализ</option>
+                        <option value="Стратегия Бабая.pdf">Стратегия Бабая</option>
+                        <option value="Управление капиталом.pdf">Управление капиталом</option>
+                        <option value="Психология трейдинга.pdf">Психология трейдинга</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-submit">Отправить заявку</button>
+            </form>
+            <div class="info">После одобрения админом файл появится в кабинете</div>
+        </section>
+    </div>
+
+    <script src="js/request_file.js"></script>
+</body>
+</html>

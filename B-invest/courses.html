@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Курсы | B-invest</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/courses.css">
+</head>
+<body>
+    <div class="gradient-bg"></div>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon" id="logoIcon"></div>
+                <div class="logo-text">
+                    <h1>B-invest</h1>
+                    <p>Бабай-Инвест</p>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="courses.html">Курсы</a>
+                <a href="faq.html">FAQ</a>
+                <a href="rates.html">Курсы валют</a>
+                <a href="login.html">Вход</a>
+            </nav>
+        </header>
+
+        <section class="page-hero">
+            <h1>Обучающие <span>курсы</span></h1>
+            <p>Выбери программу обучения и начни зарабатывать</p>
+        </section>
+
+        <section class="courses-filter">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="новичок">Новичок</button>
+            <button class="filter-btn" data-filter="средний">Средний</button>
+            <button class="filter-btn" data-filter="профи">Профи</button>
+        </section>
+
+        <div class="courses-grid" id="coursesGrid"></div>
+
+        <footer class="footer">
+            <p>© 2026 B-invest / Бабай-Инвест</p>
+        </footer>
+    </div>
+
+    <script src="js/courses.js"></script>
+</body>
+</html>
